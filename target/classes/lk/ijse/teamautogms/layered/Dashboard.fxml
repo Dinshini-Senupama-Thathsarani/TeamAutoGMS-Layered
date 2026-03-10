@@ -147,7 +147,7 @@
       </VBox>
       <ImageView fitHeight="838.0" fitWidth="800.0" layoutX="1.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@Images/download%20(2).jpeg" />
+            <Image url="@../../../../images/download (2).jpeg" />
          </image>
       </ImageView>
       <VBox layoutX="46.0" layoutY="30.0" prefHeight="139.0" prefWidth="167.0" style="-fx-background-color: #ffffff22;">
@@ -164,7 +164,7 @@
             </Label>
             <ImageView fitHeight="59.0" fitWidth="64.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@Images/Download%20Free%20Vectors,%20Images,%20Photos%20&amp;%20Videos%20_%20Vecteezy.jpeg" />
+                  <Image url="@../../../../images/customers.jpeg" />
                </image>
             </ImageView>
          </children>
@@ -183,7 +183,7 @@
             </Label>
             <ImageView fitHeight="59.0" fitWidth="64.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@Images/Traffic%20Jam%20icon%20in%20Ice%20Cream%20Style.jpeg" />
+                  <Image url="@../../../../images/Traffic Jam icon in Ice Cream Style.jpeg" />
                </image>
             </ImageView>
          </children>
@@ -202,7 +202,7 @@
             </Label>
             <ImageView fitHeight="59.0" fitWidth="64.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@Images/Gear%20Setting%20Icon%20Graphic%20Design%20Template,%20Gear%20Icons,%20Template%20Icons,%20Graphic%20Icons%20PNG%20and%20Vector%20with%20Transparent%20Background%20for%20Free%20Download.jpeg" />
+                  <Image url="@../../../../images/setting.jpeg" />
                </image>
             </ImageView>
          </children>
@@ -221,7 +221,7 @@
             </Label>
             <ImageView fitHeight="59.0" fitWidth="64.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@Images/Dependable%20free%20icons%20designed%20by%20Uniconlabs.jpeg" />
+                  <Image url="@../../../../images/Dependable free icons designed by Uniconlabs.jpeg" />
                </image>
             </ImageView>
          </children>
@@ -240,7 +240,7 @@
             </Label>
             <ImageView fitHeight="59.0" fitWidth="64.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@Images/Income%20free%20icons%20designed%20by%20Freepik.jpeg" />
+                  <Image url="@../../../../images/Income free icons designed by Freepik.jpeg" />
                </image>
             </ImageView>
          </children>
@@ -262,7 +262,7 @@
             </Label>
             <ImageView fitHeight="59.0" fitWidth="64.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@Images/Inventory%20Management%20free%20icons%20designed%20by%20gravisio.jpeg" />
+                  <Image url="@../../../../images/Inventory Management free icons designed by gravisio.jpeg" />
                </image>
             </ImageView>
          </children>

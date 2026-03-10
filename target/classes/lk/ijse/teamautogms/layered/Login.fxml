@@ -16,7 +16,7 @@
    <children>
       <ImageView fitHeight="696.0" fitWidth="917.0" layoutY="123.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@images/banner.jpeg"/>
+            <Image url="@../../../../images/banner.jpeg.jpeg" />
          </image>
       </ImageView>
       <VBox prefHeight="126.0" prefWidth="918.0" style="-fx-background-color: black;">

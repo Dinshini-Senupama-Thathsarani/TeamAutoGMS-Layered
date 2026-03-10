@@ -6,8 +6,6 @@
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextField?>
-<?import javafx.scene.image.Image?>
-<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.Pane?>
@@ -85,11 +83,6 @@
                   </TableView>
                </children>
             </VBox>
-            <ImageView fitHeight="330.0" fitWidth="264.0" layoutX="546.0" layoutY="29.0" pickOnBounds="true" preserveRatio="true">
-               <image>
-                  <Image url="@/lk/ijse/teamautogms/layered/images/download%20(3).jpeg" />
-               </image>
-            </ImageView>
          </children>
       </Pane>
    </children>

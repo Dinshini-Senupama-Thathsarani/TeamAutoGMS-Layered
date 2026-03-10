@@ -57,7 +57,7 @@ public class CustomerBOImpl implements CustomerBO {
     public void printCustomerReport() throws Exception {
         Connection conn = DBConnection.getInstance().getConnection();
         InputStream is = getClass().getResourceAsStream(
-                "/lk/ijse/teamautogms/reports/customer_report_1.jrxml");
+                "/lk/ijse/teamautogms/layered/reports/customer_report_1.jrxml");
         JasperReport jr = JasperCompileManager.compileReport(is);
         JasperPrint jp = JasperFillManager.fillReport(jr, null, conn);
         JasperViewer.viewReport(jp, false);

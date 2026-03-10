@@ -1,4 +1,4 @@
-package lk.ijse.teamautogms.controller;
+package lk.ijse.teamautogms.layered.controller;
 
 import BO.BOFactory;
 import BO.custom.CustomerBO;

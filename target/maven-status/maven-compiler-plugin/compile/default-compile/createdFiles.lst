@@ -1,6 +1,6 @@
 BO\BOFactory.class
 entity\Item.class
-lk\ijse\teamautogms\controller\CustomerController.class
+lk\ijse\teamautogms\layered\controller\CustomerController.class
 entity\Payment.class
 dto\UserDTO.class
 dao\CrudDAO.class
@@ -54,12 +54,12 @@ lk\ijse\teamautogms\layered\controller\PaymentController.class
 dao\SuperDAO.class
 BO\custom\VehicleBO.class
 lk\ijse\teamautogms\layered\controller\VehicleController.class
+lk\ijse\teamautogms\layered\controller\DashboardController.class
 entity\User.class
 dao\custom\InvoiceDAO.class
 dao\DAOFactory.class
 entity\Invoice.class
 dao\custom\ServiceDAO.class
-lk\ijse\teamautogms\controller\DashboardController.class
 dao\CrudUtil.class
 BO\impl\ServiceBOImpl.class
 dto\CategoryDTO.class

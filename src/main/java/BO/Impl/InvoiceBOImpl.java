@@ -68,7 +68,7 @@ public class InvoiceBOImpl implements InvoiceBO {
     public void printInvoiceReport() throws Exception {
         Connection conn = DBConnection.getInstance().getConnection();
         InputStream is = getClass().getResourceAsStream(
-                "/lk/ijse/teamautogms/reports/Invoice_report.jrxml");
+                "/lk/ijse/teamautogms/layered/reports/Invoice_report.jrxml");
         JasperReport jr = JasperCompileManager.compileReport(is);
         JasperPrint jp = JasperFillManager.fillReport(jr, null, conn);
         JasperViewer.viewReport(jp, false);

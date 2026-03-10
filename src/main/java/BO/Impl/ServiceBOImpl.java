@@ -65,7 +65,7 @@ public class ServiceBOImpl implements ServiceBO {
     public void printServiceReport() throws Exception {
         Connection conn = DBConnection.getInstance().getConnection();
         InputStream is = getClass().getResourceAsStream(
-                "/lk/ijse/teamautogms/reports/Service_report.jrxml");
+                "/lk/ijse/teamautogms/layered/reports/Service_report.jrxml");
         if (is == null) throw new Exception("Report file not found!");
         JasperReport jr = JasperCompileManager.compileReport(is);
         JasperPrint jp = JasperFillManager.fillReport(jr, null, conn);

@@ -1,4 +1,4 @@
-package lk.ijse.teamautogms.controller;
+package lk.ijse.teamautogms.layered.controller;
 
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
