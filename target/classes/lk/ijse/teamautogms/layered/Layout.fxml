@@ -18,7 +18,7 @@
                <children>
                   <ImageView fitHeight="702.0" fitWidth="772.0" layoutX="7.0" layoutY="4.0" pickOnBounds="true" preserveRatio="true">
                      <image>
-                        <Image url="@images/download%20(2).jpeg" />
+                        <Image url="@../../../../images/download (2).jpeg" />
                      </image>
                   </ImageView>
                </children></AnchorPane>
@@ -30,7 +30,7 @@
          <children>
             <ImageView fitHeight="120.0" fitWidth="141.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@Images/I%20will%20design%203d%20professional%20business%20logo%20design%20with%20in%2024%20hours.jpeg" />
+                  <Image url="@../../../../images/I will design 3d professional business logo design with in 24 hours.jpeg" />
                </image>
             </ImageView>
             <Label alignment="CENTER" prefHeight="27.0" prefWidth="142.0" style="-fx-background-color: #823C67;" text="TEAM AUTO MOBILE" textAlignment="CENTER" textFill="#e7caca">
