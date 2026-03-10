@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="705.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.teamautogms.layered.controller.InvoiceController">
+   <children>
+      <VBox prefHeight="53.0" prefWidth="800.0" style="-fx-background-color: #5F5959;">
+         <children>
+            <Label prefHeight="58.0" prefWidth="800.0" text="Invoice Management" textAlignment="CENTER" textFill="#f2eeee">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="295.0" />
+               </VBox.margin>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutY="54.0" prefHeight="650.0" prefWidth="800.0">
+         <children>
+            <Pane prefHeight="330.0" prefWidth="800.0" style="-fx-background-color: #7A7070;">
+               <children>
+                  <VBox layoutX="14.0" layoutY="14.0" prefHeight="54.0" prefWidth="351.0">
+                     <children>
+                        <Label text="Invoice ID" textFill="#faf7f7">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="txtInvoiceId" layoutX="10.0" layoutY="32.0" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="14.0" layoutY="78.0" prefHeight="54.0" prefWidth="351.0">
+                     <children>
+                        <Label text="Invoice Date" textFill="#faf7f7">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <DatePicker fx:id="txtInvoiceDate" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="417.0" layoutY="14.0" prefHeight="54.0" prefWidth="351.0">
+                     <children>
+                        <Label text="Service ID" textFill="#faf7f7">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="txtServiceId" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <HBox layoutX="14.0" layoutY="189.0" prefHeight="68.0" prefWidth="619.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#handleSearch" prefHeight="25.5" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Search">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="10.0" right="10.0" top="20.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleSave" prefHeight="25.5" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="save">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="10.0" right="10.0" top="20.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleUpdate" prefHeight="25.5" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Update">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="10.0" right="10.0" top="20.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleDelete" prefHeight="25.5" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Delete">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="10.0" right="10.0" top="20.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleReset" prefHeight="25.5" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Reset">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="10.0" right="10.0" top="20.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handlePrint" prefHeight="25.5" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Print">
+                           <HBox.margin>
+                              <Insets left="15.0" top="20.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <VBox layoutX="417.0" layoutY="86.0" prefHeight="54.0" prefWidth="351.0">
+                     <children>
+                        <Label text="Item ID" textFill="#faf7f7">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="txtItemId" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+               </children>
+            </Pane>
+            <Pane prefHeight="389.0" prefWidth="800.0" style="-fx-background-color: #7A7070;">
+               <children>
+                  <TableView fx:id="tblInvoice" layoutX="24.0" layoutY="31.0" prefHeight="302.0" prefWidth="761.0" style="-fx-background-color: #BFB4B4;">
+                    <columns>
+                      <TableColumn fx:id="colInvoiceId" prefWidth="148.0" text="Invoice ID" />
+                      <TableColumn fx:id="colInvoiceDate" prefWidth="184.800048828125" text="Invoice Date" />
+                        <TableColumn fx:id="colServiceId" prefWidth="234.4000244140625" text="Service ID" />
+                        <TableColumn fx:id="colItemId" prefWidth="191.4000244140625" text="Item ID" />
+                    </columns>
+                  </TableView>
+               </children>
+            </Pane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

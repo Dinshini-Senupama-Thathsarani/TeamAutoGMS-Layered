@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" fx:id="Usercontent" prefHeight="705.0" prefWidth="800.0" style="-fx-background-color: #5F5959;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.teamautogms.layered.controller.UserController">
+   <children>
+      <VBox prefHeight="44.0" prefWidth="800.0">
+         <children>
+            <Label alignment="BASELINE_CENTER" prefHeight="42.0" prefWidth="814.0" style="-fx-background-color: #5F5959;" text="User Management" textAlignment="CENTER" textFill="#e4eff7">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutY="42.0" prefHeight="660.0" prefWidth="800.0">
+         <children>
+            <Pane prefHeight="276.0" prefWidth="800.0" style="-fx-background-color: #7A7070;">
+               <children>
+                  <VBox layoutX="24.0" layoutY="14.0" prefHeight="52.0" prefWidth="241.0">
+                     <children>
+                        <Label prefHeight="18.0" prefWidth="299.0" text="User ID" textFill="#e1c9c9">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="userIdField" prefHeight="26.0" prefWidth="196.0" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="24.0" layoutY="72.0" prefHeight="52.0" prefWidth="242.0">
+                     <children>
+                        <Label text="User Name" textFill="#fcf1f1">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="userNameField" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="24.0" layoutY="132.0" prefHeight="52.0" prefWidth="242.0">
+                     <children>
+                        <Label text="User Password" textFill="#fcf2f2">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="userPasswordField" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="364.0" layoutY="33.0" prefHeight="52.0" prefWidth="323.0">
+                     <children>
+                        <Label text="User Mobile" textFill="#fcf7f7">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="userMobileField" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="364.0" layoutY="92.0" prefHeight="52.0" prefWidth="323.0">
+                     <children>
+                        <Label text="User Email" textFill="#efe7e7">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="userEmailField" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <HBox layoutX="363.0" layoutY="150.0" prefHeight="100.0" prefWidth="383.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#handleSearchUser" prefHeight="25.0" prefWidth="65.0" style="-fx-background-color: #5F5959;" text="Search" textFill="#faf7f7">
+                           <HBox.margin>
+                              <Insets right="10.0" top="30.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleSaveUser" prefHeight="26.0" prefWidth="67.0" style="-fx-background-color: #5F5959;" text="Save" textFill="#ece6e6">
+                           <opaqueInsets>
+                              <Insets left="10.0" right="10.0" top="30.0" />
+                           </opaqueInsets>
+                           <HBox.margin>
+                              <Insets left="10.0" right="10.0" top="30.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleUpdateUser" prefHeight="26.0" prefWidth="65.0" style="-fx-background-color: #5F5959;" text="Update" textFill="#ece6e6">
+                           <HBox.margin>
+                              <Insets top="30.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleDeleteUser" prefHeight="26.0" prefWidth="72.0" style="-fx-background-color: #5F5959;" text="Delete" textFill="#ece6e6">
+                           <HBox.margin>
+                              <Insets left="10.0" right="10.0" top="30.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleResetUser" prefHeight="26.0" prefWidth="65.0" style="-fx-background-color: #5F5959;" text="Reset" textFill="#ece6e6">
+                           <HBox.margin>
+                              <Insets top="30.0" />
+                           </HBox.margin>
+                        </Button>
+                     </children>
+                     <opaqueInsets>
+                        <Insets top="30.0" />
+                     </opaqueInsets>
+                  </HBox>
+                  <VBox layoutX="24.0" layoutY="198.0" prefHeight="52.0" prefWidth="242.0">
+                     <children>
+                        <Label text="User Role" textFill="#eae4e4">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="userRoleField" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+               </children>
+            </Pane>
+            <Pane prefHeight="378.0" prefWidth="800.0" style="-fx-background-color: #7A7070;">
+               <children>
+                  <TableView fx:id="tblUser" layoutX="30.0" layoutY="14.0" prefHeight="348.0" prefWidth="740.0" style="-fx-background-color: #BFB4B4;">
+                    <columns>
+                      <TableColumn fx:id="colUserId" prefWidth="64.00003051757812" text="ID" />
+                      <TableColumn fx:id="colUserName" prefWidth="102.39999389648438" text="Name" />
+                        <TableColumn fx:id="colUserPassword" prefWidth="89.5999755859375" text="Password" />
+                        <TableColumn fx:id="colUserRole" prefWidth="112.0" text="Role" />
+                        <TableColumn fx:id="colUserMobile" prefWidth="168.0" text="Mobile" />
+                        <TableColumn fx:id="colUserEmail" prefWidth="202.4000244140625" text="Email" />
+                    </columns>
+                  </TableView>
+               </children>
+            </Pane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

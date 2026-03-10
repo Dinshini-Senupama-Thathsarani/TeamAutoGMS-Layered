@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="705.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.teamautogms.layered.controller.ServiceController">
+   <children>
+      <VBox prefHeight="49.0" prefWidth="800.0" style="-fx-background-color: #5F5959;">
+         <children>
+            <Label prefHeight="60.0" prefWidth="605.0" style="-fx-background-color: #5F5959;" text="Service Management" textFill="#f2ecec">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="300.0" />
+               </VBox.margin>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutY="50.0" prefHeight="656.0" prefWidth="800.0">
+         <children>
+            <Pane prefHeight="389.0" prefWidth="800.0" style="-fx-background-color: #7A7070;">
+               <children>
+                  <VBox layoutX="24.0" layoutY="7.0" prefHeight="58.0" prefWidth="252.0">
+                     <children>
+                        <Label text="Service ID" textFill="#f4ecec">
+                           <font>
+                              <Font size="15.0" />
+                           </font></Label>
+                        <TextField fx:id="serviceIdField" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="387.0" layoutY="84.0" prefHeight="59.0" prefWidth="373.0">
+                     <children>
+                        <Label text="Service Description" textFill="#f4ecec">
+                           <font>
+                              <Font size="15.0" />
+                           </font></Label>
+                        <TextArea fx:id="serviceDescriptionArea" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="24.0" layoutY="65.0" prefHeight="58.0" prefWidth="114.0">
+                     <children>
+                        <Label text="User ID" textFill="#f4ecec">
+                           <font>
+                              <Font size="15.0" />
+                           </font></Label>
+                        <TextField fx:id="userIdField" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <HBox layoutX="231.0" layoutY="271.0" prefHeight="59.0" prefWidth="571.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#handleSearch" prefHeight="25.0" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Search">
+                           <HBox.margin>
+                              <Insets top="20.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleSave" prefHeight="25.0" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Save">
+                           <HBox.margin>
+                              <Insets left="20.0" top="20.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleUpdate" prefHeight="25.0" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Update">
+                           <HBox.margin>
+                              <Insets left="20.0" top="20.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleReset" prefHeight="25.0" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Reset">
+                           <HBox.margin>
+                              <Insets left="20.0" top="20.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handleDelete" prefHeight="25.0" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Delete">
+                           <HBox.margin>
+                              <Insets left="20.0" top="20.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#handlePrint" prefHeight="31.6" prefWidth="75.0" style="-fx-background-color: #BFB4B4;" text="Print" textFill="#0b0b0b">
+                           <HBox.margin>
+                              <Insets left="20.0" top="20.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <VBox layoutX="24.0" layoutY="123.0" prefHeight="145.0" prefWidth="170.0">
+                     <children>
+                        <Label text="Service Type" textFill="#eceaea">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <CheckBox fx:id="cbOilChange" mnemonicParsing="false" text="Oil Change" textFill="#f4f0f0" />
+                        <CheckBox fx:id="cbBrakeService" mnemonicParsing="false" text="Brake Service" textFill="#f4f0f0" />
+                        <CheckBox fx:id="cbEngineRepair" mnemonicParsing="false" text="Engine Repair" textFill="#f4f0f0" />
+                        <CheckBox fx:id="cbElectrical" mnemonicParsing="false" text="Electrical Diagnosis" textFill="#f4f0f0" />
+                        <CheckBox fx:id="cbACService" mnemonicParsing="false" text="AC Service " textFill="#f4f0f0" />
+                        <CheckBox fx:id="cbPaint" mnemonicParsing="false" text="Dent and Paint" textFill="#f4f0f0" />
+                        <CheckBox fx:id="cbSpareParts" mnemonicParsing="false" text="Spareparts Replacement" textFill="#f4f0f0" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="387.0" layoutY="14.0" prefHeight="22.0" prefWidth="100.0">
+                     <children>
+                        <Label text="Service Status" textFill="#f7f5f5">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <HBox layoutX="387.0" layoutY="36.0" prefHeight="38.0" prefWidth="214.0">
+                     <children>
+                        <RadioButton fx:id="rbCompleted" mnemonicParsing="false" prefHeight="18.0" prefWidth="120.0" text="Completed" textAlignment="CENTER" textFill="#f4ecec">
+                           <HBox.margin>
+                              <Insets top="5.0" />
+                           </HBox.margin>
+                           <toggleGroup>
+                              <ToggleGroup fx:id="statusGroup" />
+                           </toggleGroup>
+                        </RadioButton>
+                        <RadioButton fx:id="rbPending" mnemonicParsing="false" prefHeight="18.0" prefWidth="130.0" text="Pending" textAlignment="CENTER" textFill="#f4ecec" toggleGroup="$statusGroup">
+                           <HBox.margin>
+                              <Insets top="5.0" />
+                           </HBox.margin>
+                        </RadioButton>
+                     </children>
+                  </HBox>
+                  <VBox layoutX="163.0" layoutY="65.0" prefHeight="59.0" prefWidth="113.0">
+                     <children>
+                        <Label text="Car ID" textFill="#f7f6f6">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="carIdField" prefHeight="25.6" prefWidth="114.5" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="387.0" layoutY="167.0" prefHeight="107.0" prefWidth="180.0">
+                     <children>
+                        <Label text="Start Date" textFill="#f7f3f3">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <DatePicker fx:id="startDatePicker" />
+                        <Label text="End Date" textFill="#f7f3f3">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <DatePicker fx:id="endDatePicker" />
+                     </children>
+                  </VBox>
+                  <VBox layoutX="583.0" layoutY="174.0" prefHeight="58.0" prefWidth="180.0">
+                     <children>
+                        <Label text="Estimated Completion" textFill="#f7f3f3">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <DatePicker fx:id="estimatedCompletionPicker" />
+                     </children>
+                  </VBox>
+                  <VBox fx:id="txtItemId" layoutX="24.0" layoutY="274.0" prefHeight="25.6" prefWidth="114.5" style="-fx-background-color: docker exec -it mysql mysql -h localhost --port 3306 -u root -pmysq;">
+                     <children>
+                        <Label text="Item ID" textFill="#f4f2f2">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="itemIdField" style="-fx-background-color: #BFB4B4;" />
+                     </children>
+                  </VBox>
+               </children>
+            </Pane>
+            <Pane prefHeight="378.0" prefWidth="800.0" style="-fx-background-color: #7A7070;">
+               <children>
+                  <TableView fx:id="tblService" layoutX="26.0" layoutY="8.0" prefHeight="302.0" prefWidth="774.0" style="-fx-background-color: #BFB4B4;">
+                    <columns>
+                      <TableColumn fx:id="colServiceId" prefWidth="69.59997177124023" text="Service ID" />
+                      <TableColumn fx:id="colServiceType" minWidth="0.0" prefWidth="97.60003662109375" text="Service Type" />
+                        <TableColumn fx:id="colServiceStatus" minWidth="0.0" prefWidth="107.99995422363281" text="Service Status" />
+                        <TableColumn fx:id="colUserId" prefWidth="52.00006103515625" text="User ID" />
+                        <TableColumn fx:id="colCarId" prefWidth="49.5999755859375" text="Car ID" />
+                        <TableColumn fx:id="colStartDate" prefWidth="92.0" text="Start Date" />
+                        <TableColumn fx:id="colEndDate" prefWidth="83.20001220703125" text="End Date" />
+                        <TableColumn fx:id="colEstimated" prefWidth="127.99993896484375" text="Estimated Completion" />
+                        <TableColumn fx:id="colItemId" prefWidth="82.4000244140625" text="Item ID" />
+                    </columns>
+                  </TableView>
+               </children></Pane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
